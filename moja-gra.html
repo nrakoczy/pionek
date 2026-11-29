@@ -3,10 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Polecamy Murdle w kawiarni Pionek – grę logiczno-detektywistyczną z siatką dedukcyjną. Analizuj zeznania, szukaj wskazówek i rozwiązuj tajemnicze zagadki."
+    />
     <title>Murdle | Pionek</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
-  <body>
+  <body class="motyw-gry">
     <!-- Natalia Rakoczy, K2 -->
     <header>
       <a href="index.html">
@@ -29,54 +44,58 @@
 
     <main>
       <h1>Murdle</h1>
-      <figure>
-        <img
-          src="images/murdle.webp"
-          alt="Okładka gry logicznej Murdle z motywem lupki i siatki dedukcyjnej"
-          width="400"
-          height="400"
-        />
-        <figcaption>Źródło: serwis BoardGameGeek.</figcaption>
-      </figure>
+      <div class="uklad-gry">
+        <figure>
+          <img
+            src="images/murdle.webp"
+            alt="Okładka gry logicznej Murdle z motywem lupki i siatki dedukcyjnej"
+            width="400"
+            height="400"
+          />
+          <figcaption>Źródło: serwis BoardGameGeek.</figcaption>
+        </figure>
+        <div>
+          <section>
+            <h2>O grze</h2>
+            <p>
+              Murdle to wyjątkowa gra
+              <strong>logiczno-detektywistyczna</strong>, w której wcielamy się
+              w rolę śledczego badającego tajemnicze zbrodnie. Odkryj kto
+              popełnił morderstwo, jakim narzędziem oraz w jakiej lokalizacji.
+              Rozrywka opiera się na analizie zeznań podejrzanych, odnajdywaniu
+              ukrytych wskazówek oraz systematycznym wykluczaniu fałszywych
+              tropów przy pomocy specjalnej siatki dedukcyjnej.
+            </p>
+          </section>
 
-      <section>
-        <h2>O grze</h2>
-        <p>
-          Murdle to wyjątkowa gra <strong>logiczno-detektywistyczna</strong>, w
-          której wcielamy się w rolę śledczego badającego tajemnicze zbrodnie.
-          Odkryj kto popełnił morderstwo, jakim narzędziem oraz w jakiej
-          lokalizacji. Rozrywka opiera się na analizie zeznań podejrzanych,
-          odnajdywaniu ukrytych wskazówek oraz systematycznym wykluczaniu
-          fałszywych tropów przy pomocy specjalnej siatki dedukcyjnej.
-        </p>
-      </section>
-
-      <section>
-        <h2>Gra w liczbach</h2>
-        <table>
-          <caption>
-            Parametry gry logicznej Murdle
-          </caption>
-          <tbody>
-            <tr>
-              <th scope="row">Liczba graczy</th>
-              <td>2-4 osoby</td>
-            </tr>
-            <tr>
-              <th scope="row">Wiek graczy</th>
-              <td>Od 12 lat</td>
-            </tr>
-            <tr>
-              <th scope="row">Czas rozgrywki</th>
-              <td>30-45 minut</td>
-            </tr>
-            <tr>
-              <th scope="row">Rok wydania</th>
-              <td>2023</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
+          <section>
+            <h2>Gra w liczbach</h2>
+            <table class="tabela-info">
+              <caption>
+                Parametry gry logicznej Murdle
+              </caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Liczba graczy</th>
+                  <td>2-4 osoby</td>
+                </tr>
+                <tr>
+                  <th scope="row">Wiek graczy</th>
+                  <td>Od 12 lat</td>
+                </tr>
+                <tr>
+                  <th scope="row">Czas rozgrywki</th>
+                  <td>30-45 minut</td>
+                </tr>
+                <tr>
+                  <th scope="row">Rok wydania</th>
+                  <td>2023</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+      </div>
 
       <section>
         <h2>Jak się gra?</h2>
@@ -110,10 +129,19 @@
         </ul>
       </section>
 
+      <aside class="ramka">
+        <h2>Ciekawostka</h2>
+        <p>
+          Murdle zyskało ogromną popularność jako codzienna łamigłówka online,
+          zanim zostało wydane w formie bestsellerowej książki autorstwa G.T.
+          Karbera.
+        </p>
+      </aside>
+
       <section>
         <h2>Dlaczego ją polecam?</h2>
         <p>
-          Murdle to <em>świetny sposób na spędzanie wolnego czasu </em>w
+          Murdle to <em>świetny sposób na spędzanie wolnego czasu</em> w
           towarzystwie rodziny oraz przyjaciół. Rozgrywka jest niezwykle
           wciągająca. Dzięki tej grze każdy może poczuć się jak prawdziwy
           detektyw, który analizuje dowody, przesłuchuje świadków i rozwikłuje
@@ -124,7 +152,7 @@
       <section>
         <h2>Więcej informacji</h2>
         <p>
-          Opis gry i jej historie znajdziesz na stronie
+          Więcej o grze przeczytasz na
           <a href="https://murdle.com/board/" target="_blank"
             >Oficjalna strona gry</a
           >

@@ -1,0 +1,311 @@
+/* 1. Zmienne: kolory i czcionki w jednym miejscu */
+:root {
+  --bg-color: #fff8ee;
+  --text-color: #2b2118;
+  --accent-color: #c8323c;
+  --accent-color-dark: #9e2530;
+  --card-bg: #ffffff;
+  --border-color: #e6d9c6;
+  --footer-color: #2b2118;
+  --font-body: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-headings: "Fredoka", system-ui, sans-serif;
+}
+
+/* 2. Cała strona */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 3rem;
+}
+
+/* 3. Nagłówki */
+h1,
+h2 {
+  font-family: var(--font-headings);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: var(--accent-color);
+}
+h2 {
+  font-size: 1.6rem;
+  margin-top: 2.5rem;
+}
+
+/* 4. Linki */
+a {
+  color: var(--accent-color-dark);
+}
+
+a:hover {
+  color: var(--accent-color);
+  text-decoration-thickness: 3px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+a[href^="https"]::after {
+  content: " \2197";
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* 5. Nagłówek strony i menu */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  background-color: var(--card-bg);
+  border-bottom: 4px solid var(--accent-color);
+  padding: 0.75rem 1.25rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: var(--bg-color);
+}
+
+nav a[aria-current="page"] {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+/* 6. Obrazki */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #6b5b4b;
+}
+
+/* 7. Karty gier */
+.karta {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(43, 33, 24, 0.08);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.karta:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.karta h2 {
+  margin-top: 0;
+}
+.karta img {
+  border-radius: 8px;
+}
+
+/* 8. Tabele */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5rem 0;
+  background-color: var(--card-bg);
+}
+
+caption {
+  font-family: var(--font-headings);
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: left;
+  padding-bottom: 0.5rem;
+}
+
+th,
+td {
+  border: 1px solid var(--border-color);
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+thead th {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+/* 9. Stopka */
+footer {
+  background-color: var(--footer-color);
+  color: #f5ebdd;
+  padding: 2rem 1.25rem;
+}
+
+footer h2 {
+  margin-top: 0;
+}
+
+footer a {
+  color: #ffd7a8;
+}
+
+address {
+  font-style: normal;
+}
+
+/* 10. Motyw strony Polecamy */
+/* 
+Współczynniki kontrastu (min. 4.5:1):
+- tekst na tle: 13.54:1
+- biały na akcencie: 5.36:1
+- linki akcent ciemny na tle: 8.29:1
+ */
+.motyw-gry {
+  --bg-color: #f4ede2;
+  --accent-color: #1b7a43;
+  --accent-color-dark: #114f2b;
+  --border-color: #d8c8b4;
+  --font-headings: "Special Elite", cursive, sans-serif;
+}
+
+.ramka {
+  background-color: #ffffff;
+  border-left: 6px solid var(--accent-color);
+  padding: 16px 20px;
+  margin: 20px 0;
+  border-radius: 0 10px 10px 0px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.ramka:hover {
+  transform: scale(1.02);
+  cursor:
+    url("../images/lupa.svg") 10 10,
+    zoom-in;
+}
+
+.ramka h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.ramka p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.tabela-info {
+  width: 100%;
+  max-width: 700px;
+  margin: 1.5rem 0;
+}
+
+.tabela-info th {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  text-align: left;
+  padding: 8px 12px;
+  border: 1px solid var(--accent-color-dark);
+  width: 50%;
+}
+
+.tabela-info td {
+  background-color: #ffffff;
+  padding: 8px 12px;
+  border: 1px solid var(--accent-color-dark);
+  width: 50%;
+}
+
+/* 11. Układ i wersja na telefon
+
+/* katalog gier: siatka kart, tyle kolumn, ile się zmieści */
+.katalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.5rem;
+}
+
+.katalog .karta {
+  margin-bottom: 0;
+}
+
+/* tabela szersza niż ekran przewija się w poziomie, a nie cała strona */
+.tabela-przewijana {
+  overflow-x:auto;
+}
+
+@media (min-width: 48rem) {
+  h1{
+    font-size: 2.5rem;
+  }
+
+
+.dwie-kolumny {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+}
+
+/* 12. Układ strony polecamy */
+@media (min-width: 48rem) {
+  .uklad-gry {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+  .uklad-gry figure {
+    margin: 0;
+  }
+
+ .uklad-gry h2 {
+  margin-top: 0;
+}
+}
