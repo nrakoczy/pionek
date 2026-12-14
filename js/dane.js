@@ -11,7 +11,7 @@ const gry = [
   },
   {
     nazwa: "Dixit",
-    obrazek: "/images/dixit.webp",
+    obrazek: "images/dixit.webp",
     alt: "Pudełko gry Dixit z trzema wachlarzowo ułożonymi kartami",
     opis: "Opowiadasz o obrazku jednym zdaniem, a inni zgadują, którą kartę masz na myśli.",
     minGraczy: 3,
